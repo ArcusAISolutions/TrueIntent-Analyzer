@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TrueIntent Analyzer",
+  "description": "An AI-powered application to analyze conversational text (like text messages or social media interactions) and infer the potential intentions of an individual within the context of a specific relationship. It helps users understand underlying motivations such as friendship, romantic interest, jealousy, or manipulation.",
+  "requestFramePermissions": []
+}
