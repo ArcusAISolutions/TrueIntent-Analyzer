@@ -1,0 +1,13 @@
+directories:
+  output: dist-electron
+  buildResources: build
+appId: com.trueintent.analyzer
+productName: TrueIntent Analyzer
+asar: false
+files:
+  - filter:
+      - dist/**/*
+      - electron/**/*
+win:
+  target: portable
+electronVersion: 28.3.3
